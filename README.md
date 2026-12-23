@@ -16,7 +16,8 @@ PORT      STATE SERVICE       VERSION
 139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
 445/tcp   open  microsoft-ds  Windows Server 2012 R2 Datacenter 9600 microsoft-ds
 ```
-![Nmap Scan Results](img/scan.png)
+
+![Nmap Scan Results](img/Scan.png)
 ## Step 2 : ENUMERATION
 ### Searching on Web to get known vulnerabilities.
 ![Searching for Vulnerabilities](img/SearchingForServiceVuln.png)
